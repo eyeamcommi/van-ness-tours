@@ -4,11 +4,25 @@
       "source": "/1004",
       "destination": "/1004/",
       "permanent": false
+    },
+    {
+      "source": "/601",
+      "destination": "/601/",
+      "permanent": false
     }
   ],
   "headers": [
     {
       "source": "/1004/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/__cursor/assets/(.*)",
       "headers": [
         {
           "key": "Cache-Control",

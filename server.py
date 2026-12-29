@@ -28,9 +28,9 @@ class TourHandler(SimpleHTTPRequestHandler):
 
     def _redirect_tour_slash(self):
         path = urlsplit(self.path).path
-        if path == "/1004":
+        if path in ("/1004", "/601"):
             query = urlsplit(self.path).query
-            location = "/1004/" + (("?" + query) if query else "")
+            location = path + "/" + (("?" + query) if query else "")
             self.send_response(302)
             self.send_header("Location", location)
             self.send_header("Cache-Control", "no-store")
