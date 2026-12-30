@@ -92,29 +92,6 @@ window.TOUR={
           "to": "049",
           "yaw": -156,
           "pitch": -12
-        },
-        {
-          "to": "053",
-          "yaw": -105,
-          "pitch": -25
-        }
-      ]
-    },
-    {
-      "id": "053",
-      "name": "Bedroom 1 — Second View",
-      "floor": "main",
-      "yaw": 30,
-      "links": [
-        {
-          "to": "049",
-          "yaw": -93,
-          "pitch": -12
-        },
-        {
-          "to": "052",
-          "yaw": 160,
-          "pitch": -25
         }
       ]
     },

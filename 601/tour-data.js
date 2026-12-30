@@ -70,7 +70,7 @@ window.TOUR={
     },
     {
       "id": "037",
-      "name": "Living Room — Entry Side",
+      "name": "Living Room \u2014 Entry Side",
       "floor": "down",
       "yaw": 45,
       "links": [
@@ -98,7 +98,7 @@ window.TOUR={
     },
     {
       "id": "038",
-      "name": "Living Room — Opposite View",
+      "name": "Living Room \u2014 Opposite View",
       "floor": "down",
       "yaw": -70,
       "links": [
@@ -247,16 +247,6 @@ window.TOUR={
           "to": "012",
           "yaw": -76,
           "pitch": -26
-        },
-        {
-          "to": "023",
-          "yaw": -105,
-          "pitch": 6
-        },
-        {
-          "to": "024",
-          "yaw": -87,
-          "pitch": -10
         }
       ]
     },
@@ -395,50 +385,6 @@ window.TOUR={
         {
           "to": "018",
           "yaw": -169,
-          "pitch": -12
-        }
-      ]
-    },
-    {
-      "id": "023",
-      "name": "Upstairs Bedroom 3",
-      "floor": "up",
-      "yaw": -155,
-      "links": [
-        {
-          "to": "026",
-          "yaw": -59,
-          "pitch": -12
-        },
-        {
-          "to": "025",
-          "yaw": -40,
-          "pitch": -25
-        }
-      ]
-    },
-    {
-      "id": "024",
-      "name": "Upstairs Bedroom 4",
-      "floor": "up",
-      "yaw": -145,
-      "links": [
-        {
-          "to": "026",
-          "yaw": -52,
-          "pitch": -12
-        }
-      ]
-    },
-    {
-      "id": "025",
-      "name": "Upstairs Bedroom 5",
-      "floor": "up",
-      "yaw": 145,
-      "links": [
-        {
-          "to": "023",
-          "yaw": -63,
           "pitch": -12
         }
       ]

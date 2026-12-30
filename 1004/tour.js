@@ -15,7 +15,7 @@
  document.title=T.title+' — 360° Walkthrough';
  $('title').textContent=T.title;
  const sleep=ms=>new Promise(r=>setTimeout(r,ms));
- const asset=(s,suffix)=>'assets/'+s.id+'_'+suffix+'.jpg?v=leveled1';
+ const asset=(s,suffix)=>'assets/'+s.id+'_'+suffix+'.jpg?v=trim1';
  function preload(url){return new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(new Error('Unable to load '+url));im.src=url;});}
  function setRotation(on){
    rotating=on;$('rotate').classList.toggle('active',on);$('rotate').setAttribute('aria-pressed',String(on));
@@ -57,7 +57,7 @@
   for(const item of T.scenes.filter(x=>x.floor===s.floor)){
    const b=document.createElement('button');b.className='thumb'+(item.id===s.id?' active':'');b.title=item.name;b.setAttribute('role','listitem');
    b.innerHTML='<img alt="" loading="lazy"><span></span>';
-   b.querySelector('img').src='assets/'+item.id+'_thumb.jpg?v=leveled1';b.querySelector('span').textContent=item.name;
+   b.querySelector('img').src='assets/'+item.id+'_thumb.jpg?v=trim1';b.querySelector('span').textContent=item.name;
    b.onclick=()=>go(item.id);$('thumbs').appendChild(b);
   }
   const active=$('thumbs').querySelector('.active');
@@ -67,7 +67,7 @@
    if(T.floors.length>1){const h=document.createElement('div');h.className='roomgroup';h.textContent=floorNames[f];$('roomlist').appendChild(h);}
    for(const item of T.scenes.filter(x=>x.floor===f)){
     const b=document.createElement('button');b.className='roomitem'+(item.id===s.id?' active':'');
-    b.innerHTML='<img alt="" loading="lazy"><span></span>';b.querySelector('img').src='assets/'+item.id+'_thumb.jpg?v=leveled1';
+    b.innerHTML='<img alt="" loading="lazy"><span></span>';b.querySelector('img').src='assets/'+item.id+'_thumb.jpg?v=trim1';
     b.querySelector('span').textContent=item.name;b.onclick=()=>{closeMobileRooms();go(item.id)};
     $('roomlist').appendChild(b);
    }
